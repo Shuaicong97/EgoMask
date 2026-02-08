@@ -3,35 +3,35 @@ import json
 import jsonlines
 import numpy as np
 
-root_dir = "dataset/egomask"
+root_dir = "/nfs/data3/shuaicong/EgoMask/ovis"
 
 
 long_subset = {
     "meta_data_file": f"{root_dir}/subset/long/meta.json",
     "meta_expression_file": f"{root_dir}/subset/long/meta_expressions.json",
     "mask_dir": f"{root_dir}/annotations",
-    "source_frames_dir": f"{root_dir}/JPEGImages/egotracks",
+    "source_frames_dir": f"{root_dir}/JPEGImages",
 }
 
 medium_subset = {
     "meta_data_file": f"{root_dir}/subset/long/meta.json",
     "meta_expression_file": f"{root_dir}/subset/medium/meta_expressions.json",
     "mask_dir": f"{root_dir}/annotations",
-    "source_frames_dir": f"{root_dir}/JPEGImages/egotracks",
+    "source_frames_dir": f"{root_dir}/JPEGImages",
 }
 
 short_subset = {
     "meta_data_file": f"{root_dir}/subset/short/meta.json",
     "meta_expression_file": f"{root_dir}/subset/short/meta_expressions.json",
     "mask_dir": f"{root_dir}/annotations",
-    "source_frames_dir": f"{root_dir}/JPEGImages/refego",
+    "source_frames_dir": f"{root_dir}/JPEGImages",
 }
 
 full_set = {
     "meta_data_file": f"{root_dir}/meta.json",
     "meta_expression_file": f"{root_dir}/meta_expressions.json",
     "mask_dir": f"{root_dir}/annotations",
-    "source_frames_dir": f"{root_dir}/JPEGImages/egotracks",
+    "source_frames_dir": f"{root_dir}/JPEGImages",
 }
 
 dataset_mapping = {
