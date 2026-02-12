@@ -1,4 +1,6 @@
 import os
+os.environ["ACCELERATE_DISABLE_DEEPSPEED"] = "1"
+os.environ["ACCELERATE_USE_DEEPSPEED"] = "false"
 import sys
 sys.path.append(os.getcwd())
 import argparse
@@ -172,7 +174,7 @@ if __name__ == "__main__":
         low_cpu_mem_usage=True,
         vision_tower=args.vision_tower,
         seg_token_idx=args.seg_token_idx,
-        attn_implementation="flash_attention_2",
+        attn_implementation=None,
         device_map="cuda",
         empty_init=False,
         **kwargs,
